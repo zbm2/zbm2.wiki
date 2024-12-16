@@ -1,62 +1,39 @@
+
 # ZBM2
 
-
-====BlueShot====
+### BlueShot
 
 [[BlueShot:]]
 
-====RepeaterBook====
+### RepeaterBook
 
 [[RepeaterBook:]]
 
-====RepeaterBook Connect====
+### RepeaterBook Connect
 
 [[RepeaterBook Connect]]
-====CHIRP Notes====
-
+### CHIRP Notes 
 [[ChirpNotes:]]
-
-====M17====
-
+### M17
 [[M17 Introduction]]
-
-
-====YSF====
-[[YSF:]]
-
-[[YSFPi:]]
-
-[[FTM 400 Notes:]]
-
-====DMR====
-
+### YSF
+[[YSF:]] [[YSFPi:]] [[FTM 400 Notes:]]
+### DM
 [[Anytone 878 Notes:]]
-
-
-====PineTime====
-
+### PineTime
 [[PineTime Introduction]]
-
-
-====RC====
+### RC
 [[RC Notes]]
-
-====CyBuoy====
+### CyBuoy
 [[CyBuoy Notes]]
-
-====Pipistrelle====
+### Pipistrelle
 [[Pipistrelle Notes]]
-
-
-====RISC V====
+### RISC V
 [[RISC V]]
-
-====UV-K5====
+### UV-K5
 [[UV K5]]
-
-====TalkPod A36 Plus Max====
+### TalkPod A36 Plus Max
 [[TalkPod A36 Plus Max]]
-
-====3D Printing====
+### 3D Printing
 [[3D Printing]]
 
